@@ -1,72 +1,37 @@
-Hi, I'm Mayur Zala 👋
+# Hi, I'm Mayur Zala 👋
 
-Aspiring Data Analyst | Engineering Student | Data & Technology Enthusiast
+### Aspiring Data Analyst · Engineering Student
 
-Welcome to my GitHub profile! I am an aspiring Data Analyst with an interest in transforming raw data into meaningful insights. I am continuously learning and building projects using data analysis, programming, visualization, and analytical tools.
+I'm learning to turn raw data into clear, useful business insights with **SQL, Python and Excel**. This profile documents my practical projects and progress toward an entry-level data analyst role.
 
-👨‍💻 About Me
+## Featured project
 
-- 🎓 Engineering Student
-- 📊 Aspiring Data Analyst
-- 🐍 Learning and improving my Python skills
-- 📈 Interested in Data Analysis and Data Visualization
-- 🤖 Exploring Artificial Intelligence and modern technologies
-- 🚀 Building projects to develop practical data analysis skills
+### [Retail Sales Analysis — Chinook Digital Music Store](https://github.com/mayur743/zala)
 
-My goal is to become a professional Data Analyst and use data to solve real-world problems and support better decision-making.
+An educational, reproducible case study of **412 sample orders** using **SQLite, SQL, Python, pandas and matplotlib**.
 
-🛠️ Skills & Tools
+- Validates data quality and reconciles invoice totals against line items.
+- Explores monthly sales, billing countries, product mix and repeat purchasing.
+- Includes SQL joins, a CTE, a window function, three charts and Excel-ready CSV reports.
+- Documents findings, limitations, source attribution and steps to reproduce the analysis.
 
-Data Analysis
+[View project](https://github.com/mayur743/zala) · [Read findings](https://github.com/mayur743/zala/blob/main/outputs/findings.md) · [Explore SQL](https://github.com/mayur743/zala/blob/main/sql/analysis_queries.sql)
 
-- Microsoft Excel
-- Data Cleaning
-- Data Analysis
-- Data Visualization
+> This project uses a sample database, not real commercial sales. See the project README for its learning context and AI-assistance disclosure.
 
-Programming
+## What I'm practicing
 
-- Python
-- SQL (Learning)
+| Area | Focus |
+|---|---|
+| SQL & SQLite | Joins, aggregation, CTEs, window functions |
+| Python | pandas, matplotlib, reusable analysis scripts |
+| Data quality | Validation, reconciliation and reproducibility |
+| Communication | KPI definitions, charts and cautious recommendations |
 
-Python Libraries
+**Continuing to learn:** Excel reporting, statistics and dashboard design. I list completed work above rather than presenting planned projects as finished.
 
-- Pandas (Learning)
-- NumPy (Learning)
-- Matplotlib (Learning)
+## Career goal
 
-Other Interests
+Build a strong, honest portfolio and start a career in data analysis. I'm interested in opportunities to learn, collaborate and solve practical data problems.
 
-- Artificial Intelligence
-- Machine Learning
-- Problem Solving
-
-📊 Projects
-
-I am currently building my Data Analyst portfolio.
-
-Future projects will include:
-
-- 🔹 Sales Data Analysis — Identifying trends, top-performing products, and business insights.
-- 🔹 Excel Dashboard — Creating interactive dashboards using formulas, PivotTables, and charts.
-- 🔹 Python Data Analysis — Cleaning, analyzing, and visualizing datasets using Python.
-- 🔹 SQL Data Analysis — Extracting and analyzing meaningful information from databases.
-- 🔹 Data Visualization Projects — Creating visual reports and dashboards to communicate insights effectively.
-
-🎯 Current Learning Journey
-
-Excel → SQL → Python → Pandas → Data Visualization → Statistics → Machine Learning Basics
-
-I am focused on improving my practical skills and building real-world projects.
-
-🎯 Career Goal
-
-My goal is to build a strong portfolio of data analysis projects and start my career as a Data Analyst.
-
-I believe that continuous learning, practical projects, and curiosity are the keys to becoming a successful data professional.
-
-📫 Connect With Me
-
-- 💻 GitHub: "@mayur743" (https://github.com/mayur743)
-
-⭐ Feel free to explore my repositories and follow my learning journey!
+[Explore my repositories](https://github.com/mayur743?tab=repositories)
