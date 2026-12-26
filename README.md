@@ -14,7 +14,7 @@ I build practical, reproducible workflows that turn messy raw data into reliable
 ## Featured Projects
 
 ### 1. DataSense AI — Data Quality, BI & Predictive Analytics Platform
-> Full-Stack Data Engineering, Quality Profiling, EDA/BI & ML Studio · *Local Capstone / Publishing Soon*
+> Full-Stack Data Engineering, Quality Profiling, EDA/BI & ML Studio · *In Active Development · Publishing Soon*
 
 - **Multi-Source Ingestion & Tenant Governance:** Built CSV/TSV/XLSX/JSON upload streaming, read-only SQL database imports (PostgreSQL, MySQL, SQLite), SSRF-guarded REST ingestion, Argon2id + JWT auth, 6-role RBAC, and immutable dataset versioning (`raw`, `processed`, `final`).
 - **Automated Profiling & Cleaning Engine:** Implemented 5-dimension quality scoring (missing/sentinel tokens, exact & fuzzy duplicates, IQR/Z-score outliers, format checks) with explicit unverified-accuracy flagging, plus 12 non-destructive cleaning operations with undo/redo lineage and an AST-validated `python -I` sandbox.
